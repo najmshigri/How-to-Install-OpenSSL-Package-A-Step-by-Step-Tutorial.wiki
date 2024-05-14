@@ -7,6 +7,7 @@ The first step is to search for the OpenSSL package using the Windows Package Ma
 
 
 winget search openssl
+
 This command will scour the configured sources for OpenSSL packages available for installation.
 
 Step 2: Identify the Package ID
@@ -19,6 +20,7 @@ With the package ID in hand, proceed to install OpenSSL using the winget install
 
 
 winget install --id ShiningLight.OpenSSL
+
 This command will fetch the specified OpenSSL package and install it on your system.
 
 Review and Verify
@@ -31,6 +33,7 @@ To utilize OpenSSL from the command line seamlessly, it's essential to add its b
 
 
 setx PATH "%PATH%;C:\Program Files\OpenSSL-Win64\bin" /M
+
 This command appends the OpenSSL binary directory to the PATH variable, allowing you to run OpenSSL commands from any location in the command prompt.
 
 Conclusion
