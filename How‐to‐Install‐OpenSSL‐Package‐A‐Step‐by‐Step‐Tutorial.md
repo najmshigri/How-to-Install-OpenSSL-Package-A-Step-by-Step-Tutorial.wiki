@@ -38,8 +38,7 @@ This command appends the OpenSSL binary directory to the PATH variable, allowing
 
 Conclusion
 
-In conclusion, installing OpenSSL on your Windows system is a straightforward process thanks to the Windows Package Manager. By following these steps, you can ensure that your system is equipped with the necessary tools to implement secure communication protocols. If you encounter any issues during the installation process or require further assistance, don't hesitate to seek help. Your data security is worth the effort!
-
+In conclusion, installing OpenSSL on your Windows system is a straightforward process thanks to the Windows Package Manager. By following these steps, you can ensure that your system is equipped with the necessary tools to implement secure communication protocols.
 
 
 
